@@ -1,0 +1,23 @@
+name: mapindex
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - search
+    - maps
+    - travel
+    - geospatial
+    - remote
+about:
+  title: MapIndex
+  description: Search millions of maps made by people (Google My Maps, uMap, …) by topic and place, and read their places with the authors' notes and coordinates
+  icon: https://mapindex.org/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mapindex.org/mcp
+oauth:
+  - provider: mapindex
+    secret: mapindex.personal_access_token
+    env: MAPINDEX_PERSONAL_ACCESS_TOKEN
